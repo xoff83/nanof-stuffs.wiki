@@ -7,3 +7,6 @@
 
 Et pour les ESP 8266:
 ![GPIO 8266](https://github.com/xoff83/nanof-stuffs/assets/8421078/b6e4e495-44d8-42c0-a55e-822d3a8275f4)
+
+
+https://docs.espressif.com/projects/esp-idf/en/latest/
