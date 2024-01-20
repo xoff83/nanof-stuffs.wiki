@@ -6,6 +6,6 @@ Si vous venez du monde Microsoft et plus particulièrement de C#, le ticket d'en
  
 # Installation de nanoframework
 # Flash initial du microController
-## Schéma d'architecture :
+## [Schémas](https://github.com/xoff83/nanof-stuffs/wiki/Esp32#sch%C3%A9ma) d'architecture
 
 
